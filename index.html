@@ -25,15 +25,18 @@ button{flex:1;min-height:46px;border-radius:12px;font:600 15px system-ui,sans-se
 .q{flex:0 0 auto;padding:0 10px;font-size:13px;background:none;border-color:#3a4658;min-height:40px}
 .tmr{height:5px;background:#1d2733;margin:0 10px;border-radius:3px;overflow:hidden}.tmr i{display:block;height:100%;width:0;background:var(--brass)}
 .who{text-align:center;font-size:12px;color:var(--mut);min-height:18px;padding-top:3px}
-.tb{position:relative;width:100%;flex:1;min-height:300px}
-.fl{position:absolute;inset:7% 4%;border-radius:50%/40%;background:radial-gradient(ellipse at center,var(--felt),var(--felt2));border:5px solid #2a2118;box-shadow:0 0 0 2px var(--brass),inset 0 0 40px #0008}
-.ctr{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:6px;width:70%}
+.tb{position:relative;width:100%;flex:1;min-height:360px}
+.fl{position:absolute;inset:7% 4%;border-radius:50%/40%;background:radial-gradient(ellipse at center,var(--felt),var(--felt2));border:8px solid #4a2f1b;box-shadow:0 0 0 2px var(--brass),inset 0 0 40px #0008}
+.ctr{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:6px;width:70%}
 .pot{font-weight:700;color:var(--brass)}
-.bd{display:flex;gap:4px}
+.bd{display:flex;gap:4px}.bd .card{--w:min(44px,11.5vw)}
 .res{font-size:12px;text-align:center;min-height:16px}
-.st{position:absolute;transform:translate(-50%,-50%);width:78px;text-align:center}
+.st{position:absolute;transform:translate(-50%,-50%);width:66px;text-align:center}
+.pl{background:#000a;border-radius:8px;padding:1px 4px;font-size:11px;line-height:1.25;margin-top:2px}.pl span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pl b{color:var(--brass)}
+.bk{position:absolute;right:-12px;top:-8px;display:flex}.bk .card{--w:16px;margin-left:-9px;border:1px solid var(--card)}
+.em .av{border:2px dashed #55657a;background:none;color:var(--mut);font-size:20px}.em .pl{background:none;color:var(--mut)}
 .st.fo{opacity:.4}
-.av{width:44px;height:44px;margin:0 auto;border-radius:50%;background:#2b3a4e;border:3px solid #55657a;display:flex;align-items:center;justify-content:center;font-weight:700;position:relative}
+.av{width:40px;height:40px;margin:0 auto;border-radius:50%;background:#2b3a4e;border:3px solid #55657a;display:flex;align-items:center;justify-content:center;font-weight:700;position:relative}
 .st.on .av{border-color:var(--brass);box-shadow:0 0 12px var(--brass)}
 .av u{position:absolute;right:-8px;bottom:-4px;background:var(--brass);color:#1a1405;border-radius:50%;width:17px;height:17px;font:700 10px/17px sans-serif;text-decoration:none}
 .nm{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -44,7 +47,21 @@ button{flex:1;min-height:46px;border-radius:12px;font:600 15px system-ui,sans-se
 .card i{font-style:normal;font-size:.85em}.card.r{color:var(--red)}
 .card.k{background:repeating-linear-gradient(45deg,#2b4f86 0 3px,#1c3560 3px 6px);border:2px solid var(--card)}
 .card.e{background:#0003;border:1px dashed #fff3}
-.sm{--w:24px}.bg{--w:58px}
+.sm{--w:24px}.bg{--w:58px}.card{position:relative}
+.hero{touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
+.hero.pk:not(.rev) .card::after{content:"";position:absolute;inset:0;border-radius:5px;background:repeating-linear-gradient(45deg,#2b4f86 0 4px,#1c3560 4px 8px);border:2px solid var(--card)}
+.hint{text-align:center;font-size:11px;color:var(--mut);padding-bottom:2px}
+#nv{display:flex;background:var(--pn);border-top:1px solid #243041}
+.nb{flex:1;background:none;border:0;border-radius:0;min-height:54px;color:var(--mut);font-size:11px;display:flex;flex-direction:column;gap:2px;align-items:center;justify-content:center}
+.nb.on{color:var(--brass)}
+.bt{display:inline-flex;align-items:center;gap:3px;font-size:11px;font-weight:700;margin-top:2px}
+.bt i{width:12px;height:12px;border-radius:50%;background:radial-gradient(#e0443e 40%,#fff 42% 55%,#e0443e 57%)}
+.wm{position:absolute;left:50%;top:36%;transform:translate(-50%,-50%);font:800 20px Georgia,serif;letter-spacing:4px;color:#ffffff14;pointer-events:none;white-space:nowrap}
+.st.on .av{border-color:transparent;background:linear-gradient(#2b3a4e,#2b3a4e) padding-box,conic-gradient(var(--brass) calc(var(--p,1)*360deg),#55657a 0) border-box}
+#gf{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);display:none;gap:6px;background:var(--pn);padding:8px;border-radius:14px;box-shadow:0 4px 20px #000a;z-index:5}
+#gf button{flex:0 0 auto;min-width:46px;font-size:22px}
+.gfl{position:fixed;font-size:34px;pointer-events:none;animation:up 1.8s ease-out forwards;z-index:6}
+@keyframes up{from{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,-90px) scale(1.5)}}
 .hero{display:flex;gap:6px;justify-content:center;padding:6px}
 .hero.fo{opacity:.4}
 #cl{flex:1;overflow:auto;padding:10px;display:flex;flex-direction:column;gap:6px}
@@ -55,12 +72,13 @@ input[type=range]{accent-color:var(--brass);padding:0}
 .er{color:#ff7b7b;min-height:20px}
 .nc{background:#1d2b1d;border-radius:10px;padding:8px;margin-top:6px;font-weight:600}
 </style></head><body>
-<div id="app"><div id="hd"></div><div id="v"></div></div>
+<div id="app"><div id="hd"></div><div id="v"></div><div id="nv"></div></div><div id="gf"></div>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const RK=r=>({11:'J',12:'Q',13:'K',14:'A'}[r]||r),SU=['♠','♥','♦','♣'],dec=c=>({r:c>>2,s:c&3});
 const HN=['High card','Pair','Two pair','Three of a kind','Straight','Flush','Full house','Four of a kind','Straight flush'];
 let db,me=null,adm=false,P={},S=null,H={},tab='l',cur='',dlL=0,chat=[],hist=[],rv=null,NC='',started=false;
+let PEEK=true,g0=null,gz=null;try{PEEK=localStorage.getItem('pkpeek')!=='0'}catch(e){}
 let E=null,HL={},DK=[],hostOn=false,seen={},first=true,Q=Promise.resolve(),timer=0,nt=0,lis=false;
 async function hs(s){try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('pk:'+s.trim().toUpperCase()));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){let h=5381;for(const c of s.toUpperCase())h=(h*33^c.charCodeAt(0))>>>0;return 'x'+h}}
 function code(){const a=new Uint8Array(6);crypto.getRandomValues(a);return [...a].map(x=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[x%32]).join('')}
@@ -81,19 +99,19 @@ function deck(){const d=[];for(let s=0;s<4;s++)for(let r=2;r<=14;r++)d.push(r*4+
 const live=()=>E.seats.filter(s=>!s.fold),pot=()=>E.seats.reduce((a,s)=>a+(s.tot||0),0);
 function pub(){if(E.turn>=0&&E.dlH)E.tl=Math.max(0,(E.dlH-Date.now())/1000);const j=JSON.stringify(E);Q=Q.then(()=>db.doc('game/state').set(JSON.parse(j))).catch(()=>{})}
 function post(i,a){const s=E.seats[i],x=Math.min(a,s.chips);s.chips-=x;s.bet+=x;s.tot+=x;if(!s.chips)s.allin=true}
-function startGame(cfg){hostOn=true;E={run:true,cfg,seats:[],dealer:-1,board:[],ph:'wait',turn:-1,aid:0,tl:0,res:'Waiting for players',hn:0,wait:[],cb:0};HL={};
+function startGame(cfg){hostOn=true;E={run:true,cfg,seats:[],dealer:-1,board:[],ph:'wait',turn:-1,aid:0,tl:0,res:'Waiting for players',hn:0,wait:[],cb:0,dpos:-1};HL={};
  db.doc('game/hole').set({h:{}});pub();if(!lis){lis=true;db.collection('act').onSnapshot(sn=>{sn.docChanges().forEach(ch=>{if(ch.type==='removed')return;const d=ch.doc.data(),id=ch.doc.id;if(seen[id]===d.k)return;seen[id]=d.k;if(!first&&hostOn&&E.run)handle(id,d)});first=false})}}
 function sched(){clearTimeout(nt);if(E.ph!=='play'&&E.seats.length+E.wait.length>=2)nt=setTimeout(startHand,2500)}
 async function startHand(){
  clearTimeout(timer);clearTimeout(nt);if(!hostOn||!E.run)return;
  E.seats=E.seats.filter(s=>!s.lv);
- E.wait.forEach(id=>{if(!E.seats.some(s=>s.id===id)&&E.seats.length<6)E.seats.push({id})});E.wait=[];
+ E.wait.forEach(w=>{if(!E.seats.some(s=>s.id===w.id||s.pos===w.pos)&&E.seats.length<8)E.seats.push({id:w.id,pos:w.pos})});E.wait=[];
  E.seats.forEach(s=>{const p=P[s.id];s.n=p?p.n:'?';s.chips=p?p.c:0;s.sh=null});
- E.seats=E.seats.filter(s=>s.chips>0);
+ E.seats=E.seats.filter(s=>s.chips>0).sort((a,b)=>a.pos-b.pos);
  if(E.seats.length<2){E.ph='wait';E.board=[];E.turn=-1;E.res='Waiting for players';return pub()}
  const d=DK=deck(),nc=E.cfg.v==='o'?4:2;HL={};E.board=[];E.stage=0;E.res='';E.hn++;
  E.seats.forEach(s=>{Object.assign(s,{bet:0,tot:0,fold:false,allin:false,acted:false,last:''});HL[s.id]=Array.from({length:nc},()=>d.pop())});
- const n=E.seats.length;E.dealer=(E.dealer+1)%n;
+ const n=E.seats.length;let di=E.seats.findIndex(s=>s.pos>E.dpos);if(di<0)di=0;E.dealer=di;E.dpos=E.seats[di].pos;
  const sb=n===2?E.dealer:(E.dealer+1)%n,bb=(sb+1)%n;
  post(sb,E.cfg.sb);post(bb,E.cfg.bb);E.cb=Math.max(E.seats[sb].bet,E.seats[bb].bet);E.mr=E.cfg.bb;E.cur=bb;E.ph='play';
  await db.doc('game/hole').set({h:HL}).catch(()=>{});loop()}
@@ -137,8 +155,8 @@ async function fin(sd){
  nt=setTimeout(startHand,8000)}
 function handle(id,d){
  const i=E.seats.findIndex(s=>s.id===id);
- if(d.t==='join'){if(i<0&&!E.wait.includes(id)&&P[id]&&P[id].c>0){E.wait.push(id);pub();if(E.ph!=='play')sched()}}
- else if(d.t==='leave'){E.wait=E.wait.filter(x=>x!==id);if(i>=0){if(E.ph==='play'){E.seats[i].lv=true;if(E.turn===i)return apply(i,'f')}else E.seats.splice(i,1)}pub()}
+ if(d.t==='join'){const p=+d.x;if(i<0&&!E.wait.some(w=>w.id===id)&&P[id]&&P[id].c>0&&Number.isInteger(p)&&p>=0&&p<8&&!E.seats.some(q=>q.pos===p)&&!E.wait.some(w=>w.pos===p)){E.wait.push({id,pos:p});pub();if(E.ph!=='play')sched()}}
+ else if(d.t==='leave'){E.wait=E.wait.filter(w=>w.id!==id);if(i>=0){if(E.ph==='play'){E.seats[i].lv=true;if(E.turn===i)return apply(i,'f')}else E.seats.splice(i,1)}pub()}
  else if(d.t==='show'){if(i>=0&&E.ph==='done'){E.seats[i].sh=HL[id];pub()}}
  else if(E.ph==='play'&&i===E.turn&&d.a===E.aid&&['f','c','r'].includes(d.t))apply(i,d.t,d.x)}
 async function endG(){
@@ -176,9 +194,9 @@ function start(){if(started)return;started=true;
  db.collection('players').onSnapshot(s=>{P={};s.docs.forEach(d=>P[d.id]=d.data());R()});
  db.doc('game/state').onSnapshot(s=>{S=s.exists?s.data():null;if(S)dlL=Date.now()+(S.tl||0)*1000;R()});
  db.doc('game/hole').onSnapshot(s=>{H=s.exists?(s.data().h||{}):{};R()});
- db.collection('chat').orderBy('z','desc').limit(40).onSnapshot(s=>{chat=s.docs.map(d=>d.data()).reverse();R()});
+ db.collection('chat').orderBy('z','desc').limit(40).onSnapshot(s=>{chat=s.docs.map(d=>d.data()).reverse();const mz=Math.max(0,...chat.map(m=>m.z));if(gz===null)gz=mz;else{chat.filter(m=>m.g&&m.z>gz).forEach(fly);gz=Math.max(gz,mz)}R()});
  db.collection('hist').orderBy('z','desc').limit(15).onSnapshot(s=>{hist=s.docs.map(d=>d.data());R()});
- setInterval(()=>{const b=$('tb');if(b&&S&&S.ph==='play'&&S.turn>=0){const f=Math.max(0,Math.min(1,(dlL-Date.now())/(S.cfg.tm*1000)));b.style.width=f*100+'%';b.style.background=f<.25?'#e0443e':''}},300)}
+ setInterval(()=>{const b=$('tb');if(b&&S&&S.ph==='play'&&S.turn>=0){const f=Math.max(0,Math.min(1,(dlL-Date.now())/(S.cfg.tm*1000)));b.style.width=f*100+'%';b.style.background=f<.25?'#e0443e':'';const a=document.querySelector('.st.on .av');if(a)a.style.setProperty('--p',f)}},300)}
 async function send(t,x){if(!me)return;try{await db.doc('act/'+me.id).set({t,x:x||0,a:S?S.aid:0,k:Math.random().toString(36).slice(2)})}catch(e){}}
 function sm(){const i=$('ci'),x=i.value.trim();if(!x)return;i.value='';db.collection('chat').add({n:me&&P[me.id]?P[me.id].n:'Admin',x:x.slice(0,200),z:Date.now()})}
 function cd(c,k=''){const r=c>>2,s=c&3;return `<div class="card ${s==1||s==2?'r':''} ${k}"><b>${RK(r)}</b><i>${SU[s]}</i></div>`}
@@ -187,21 +205,32 @@ const LAY={2:[0,3],3:[0,2,4],4:[0,2,3,4],5:[0,1,2,4,5],6:[0,1,2,3,4,5]},POS=[[50
 function tbl(){
  if(!S||!S.run)return '<div class="pad">No game is running. The admin starts one from the Admin tab.</div>';
  const n=S.seats.length,my=me?S.seats.findIndex(s=>s.id===me.id):-1,piv=my<0?0:my,nc=S.cfg.v==='o'?4:2,pt=S.seats.reduce((a,s)=>a+(s.tot||0),0);
- const seats=S.seats.map((s,i)=>{const r=(i-piv+n)%n,[x,y]=POS[(LAY[n]||[0])[r]||0];
-  const cs=i===my||s.fold||S.ph==='wait'?'':(s.sh?s.sh.map(c=>cd(c,'sm')).join(''):Array(nc).fill('<div class="card sm k"></div>').join(''));
-  return `<div class="st${s.fold?' fo':''}${S.turn===i?' on':''}" style="left:${x}%;top:${y}%"><div class="av">${esc((s.n||'?')[0])}${S.dealer===i?'<u>D</u>':''}</div><div class="nm">${esc(s.n||'')}</div><div class="cp">${s.chips}</div><div class="mn">${cs}</div>${s.last?`<div class="lb">${esc(s.last)}</div>`:''}</div>`}).join('');
+ const POS8=[[50,91],[15,76],[11,54],[15,26],[50,9],[85,26],[89,54],[85,76]],W=S.wait||[],mw=me?W.find(w=>w.id===me.id):null,pv=my>=0?S.seats[my].pos:(mw?mw.pos:0);
+ const seats=[0,1,2,3,4,5,6,7].map(k=>{const[x,y]=POS8[(k-pv+8)%8],i=S.seats.findIndex(q=>q.pos===k),w=W.find(q=>q.pos===k),ps=`style="left:${x}%;top:${y}%"`;
+  if(i<0){if(w){const p=P[w.id];return `<div class="st em" ${ps}><div class="av">${esc(((p&&p.n)||'?')[0])}</div><div class="pl"><span>${esc((p&&p.n)||'')}</span>next hand</div></div>`}
+   const can=me&&my<0&&!mw&&P[me.id]&&P[me.id].c>0;return `<div class="st em" ${ps}>${can?`<div class="av" onclick="send('join',${k})">+</div><div class="pl">Sit</div>`:'<div class="av"></div>'}</div>`}
+  const s=S.seats[i],bk=i===my||s.fold||S.ph==='wait'||s.sh?'':`<div class="bk">${Array(nc).fill('<div class="card k"></div>').join('')}</div>`,sh=s.sh&&!s.fold?`<div class="mn">${s.sh.map(c=>cd(c,'sm')).join('')}</div>`:'';
+  return `<div class="st${s.fold?' fo':''}${S.turn===i?' on':''}" data-n="${esc(s.n||'')}" ${ps}><div class="av"${i!==my?` onclick="gm(${i})"`:''}>${esc((s.n||'?')[0])}${S.dealer===i?'<u>D</u>':''}${bk}</div><div class="pl"><span>${esc(s.n||'')}</span><b>${s.chips}</b></div>${sh}${s.last?`<div class="lb">${esc(s.last)}</div>`:''}${s.bet?`<div class="bt"><i></i>${s.bet}</div>`:''}</div>`}).join('');
  const bd=[0,1,2,3,4].map(i=>S.board[i]!=null?cd(S.board[i]):'<div class="card e"></div>').join('');
  const who=S.turn>=0&&S.seats[S.turn]?esc(S.seats[S.turn].n)+' to act':(S.ph==='done'?'Hand over':'');
  let ctl='';const p=me&&P[me.id];
  if(my>=0){const s=S.seats[my],h=H[me.id]||[];
-  ctl=`<div class="hero${s.fold?' fo':''}">${h.map(c=>cd(c,'bg')).join('')}</div>`;
+  ctl=`<div class="hero${s.fold?' fo':''}${PEEK?' pk':''}" id="hc" onpointerdown="pkd(event)" onpointermove="pkv(event)" onpointerup="pku(event)" onpointercancel="pku(event)">${h.map(c=>cd(c,'bg')).join('')}</div><div class="hint" onclick="tpk()">${PEEK?'Hold cards to peek, swipe up to fold':'Swipe cards up to fold'} (tap to change)</div>`;
   if(S.ph==='play'&&S.turn===my){const tc=S.cb-s.bet,mx=s.bet+s.chips,mn=Math.min(S.cb+S.mr,mx),pl=S.cfg.v==='o'?S.cb+pt+tc:1e12,mc=Math.max(Math.min(mx,pl),mn),v=Math.min(Math.max(rv||mn,mn),mc);
    ctl+=`<div class="row"><button class="f" onclick="act('f')">Fold</button><button class="c" onclick="act('c')">${tc?'Call '+Math.min(tc,s.chips):'Check'}</button></div>`+(mc>S.cb?`<div class="row"><input type="range" id="sl" min="${mn}" max="${mc}" step="${S.cfg.sb>=10?10:1}" value="${v}" oninput="sv(this.value)"></div><div class="row"><button class="q" onclick="qs(.5)">½ pot</button><button class="q" onclick="qs(1)">Pot</button>${S.cfg.v==='o'?'':'<button class="q" onclick="qs(0)">All-in</button>'}<button class="r" onclick="act('r',+$('sl').value)">${tc?'Raise to':'Bet'} <span id="rv">${v}</span></button></div>`:'')}
   else if(S.ph==='done')ctl+=`<div class="row">${s.sh?'':'<button class="c" onclick="send(\'show\')">Show my cards</button>'}<button class="f" onclick="send(\'leave\')">Leave table</button></div>`;
   else ctl+=`<div class="row"><button class="f" onclick="send('leave')">Leave table</button></div>`}
- else if(me&&p)ctl=`<div class="row"><button class="c" onclick="send('join')" ${p.c>0?'':'disabled'}>${S.wait&&S.wait.includes(me.id)?'Seat requested':'Take a seat ('+p.c+' chips)'}</button></div>`;
- return `<div class="tmr"><i id="tb"></i></div><div class="who">${who||'&nbsp;'}</div><div class="tb"><div class="fl"></div><div class="ctr"><div class="pot">${pt?'Pot '+pt:''}</div><div class="bd">${bd}</div><div class="res">${esc(S.res||'')}</div></div>${seats}</div>${ctl}`}
+ else if(me&&p)ctl=`<div class="who" style="padding:10px">${mw?'Seat reserved. You join the next hand.':p.c>0?'Tap a + seat to sit down. Your chips: '+p.c:'You have no chips. Ask the admin.'}</div>`+(mw?`<div class="row"><button class="f" onclick="send('leave')">Leave seat</button></div>`:'');
+ return `<div class="tmr"><i id="tb"></i></div><div class="who">${who||'&nbsp;'}</div><div class="tb"><div class="fl"></div><div class="wm">${S.cfg.v==='o'?'OMAHA':'HOLD’EM'}</div><div class="ctr"><div class="pot">${pt?'Pot '+pt:''}</div><div class="bd">${bd}</div><div class="res">${esc(S.res||'')}</div></div>${seats}</div>${ctl}`}
 function act(t,x){rv=null;send(t,x)}
+function tpk(){PEEK=!PEEK;try{localStorage.setItem('pkpeek',PEEK?'1':'0')}catch(e){}R()}
+function pkd(e){g0={y:e.clientY};e.currentTarget.classList.add('rev');try{e.currentTarget.setPointerCapture(e.pointerId)}catch(x){}}
+function pkv(e){if(g0)e.currentTarget.style.transform='translateY('+Math.min(0,e.clientY-g0.y)+'px)'}
+function pku(e){const el=e.currentTarget,d=g0?g0.y-e.clientY:0;g0=null;el.style.transform='';el.classList.remove('rev');
+ if(d>70&&S&&S.ph==='play'&&me){const my=S.seats.findIndex(q=>q.id===me.id);if(my>=0&&S.turn===my){if(S.cb>S.seats[my].bet)act('f');else{const w=document.querySelector('.who');if(w)w.textContent='Nothing to call: tap Check'}}}}
+function gm(i){if(!me&&!adm)return;$('gf').innerHTML=['🌹','🍺','👏','💣','🤡'].map(e=>`<button onclick="sg('${e}',${i})">${e}</button>`).join('')+'<button onclick="$(\'gf\').style.display=\'none\'">✕</button>';$('gf').style.display='flex'}
+function sg(e,i){$('gf').style.display='none';if(S&&S.seats[i])db.collection('chat').add({x:e,g:1,to:S.seats[i].n,z:0})}
+function fly(m){const e=[...document.querySelectorAll('.st')].find(x=>x.dataset.n===m.to);if(!e)return;const r=e.getBoundingClientRect(),d=document.createElement('div');d.className='gfl';d.textContent=m.x;d.style.left=r.left+r.width/2+'px';d.style.top=r.top+'px';document.body.appendChild(d);setTimeout(()=>d.remove(),1900)}
 function sv(v){rv=+v;$('rv').textContent=v}
 function qs(f){const s=S.seats.find(q=>q.id===me.id),pt=S.seats.reduce((a,q)=>a+q.tot,0),tc=S.cb-s.bet,mx=s.bet+s.chips,mn=Math.min(S.cb+S.mr,mx),pl=S.cfg.v==='o'?S.cb+pt+tc:1e12,mc=Math.max(Math.min(mx,pl),mn);
  let t=f?Math.round((S.cb+f*(pt+tc))/10)*10:mc;t=Math.min(Math.max(t,mn),mc);$('sl').value=t;sv(t)}
@@ -219,14 +248,15 @@ async function newC(id){const k=code();NC=P[id].n+'’s new code: '+k+' (shown o
 function setC(id){db.doc('players/'+id).update({c:Math.max(0,+$('ch_'+id).value||0)})}
 function delP(id){if(confirm('Remove this player?'))db.doc('players/'+id).delete()}
 function R(){
- const t=me||adm?[['t','Table'],['c','Chat'],['h','History']].concat(adm?[['a','Admin']]:[]):[];
- $('hd').innerHTML=`<b>Poker Club${S&&S.run?' '+(S.cfg.v==='o'?'Omaha':'Hold’em')+' '+S.cfg.sb+'/'+S.cfg.bb:''}</b>`+t.map(([k,l])=>`<button class="tab${tab===k?' on':''}" onclick="tab='${k}';R()">${l}</button>`).join('')+(t.length?'<button class="tab" onclick="exit()">Exit</button>':'');
+ const t=me||adm?[['t','Table','♠'],['c','Chat','💬'],['h','History','🕘']].concat(adm?[['a','Admin','⚙']]:[]):[];
+ $('hd').innerHTML=`<b>Poker Club${S&&S.run?' '+(S.cfg.v==='o'?'Omaha':'Hold’em')+' '+S.cfg.sb+'/'+S.cfg.bb:''}</b>`+(t.length?'<button class="tab" onclick="exit()">Exit</button>':'');
+ $('nv').innerHTML=t.map(([k,l,i])=>`<button class="nb${tab===k?' on':''}" onclick="tab='${k}';R()"><span style="font-size:18px">${i}</span>${l}</button>`).join('');
  if(!me&&!adm){if(cur!=='l'){cur='l';$('v').innerHTML=`<div class="pad"><h3>Enter your code</h3><label>Player code<input id="lp" autocapitalize="characters" autocomplete="off"></label><h3>Admin only</h3><label>Admin code (the first one entered becomes the admin code)<input id="la" type="password" autocomplete="off"></label><div class="er" id="le"></div><div class="row" style="padding:0"><button class="go" onclick="doLogin()">Enter</button></div></div>`}return}
  if(tab!==cur){cur=tab;$('v').innerHTML=tab==='c'?'<div id="cl"></div><div class="row"><input id="ci" placeholder="Message" maxlength="200" onkeydown="if(event.key===\'Enter\')sm()"><button class="c" style="flex:0 0 80px" onclick="sm()">Send</button></div>':'<div id="b"></div>'}
  if(tab==='t')$('b').innerHTML=tbl();
  else if(tab==='h')$('b').innerHTML=hst();
  else if(tab==='a'){const f=document.activeElement;if(!(f&&f.tagName==='INPUT'&&$('b').contains(f)))$('b').innerHTML=adm_()}
- else if(tab==='c'){const l=$('cl');l.innerHTML=chat.map(m=>`<div class="m"><b>${esc(m.n)}</b><br>${esc(m.x)}</div>`).join('')||'<div style="color:var(--mut)">No messages yet.</div>';l.scrollTop=l.scrollHeight}}
+ else if(tab==='c'){const l=$('cl');l.innerHTML=chat.map(m=>m.g?`<div class="m"><b>${esc(m.n)}</b> sent ${esc(m.x)} to ${esc(m.to||'')}</div>`:`<div class="m"><b>${esc(m.n)}</b><br>${esc(m.x)}</div>`).join('')||'<div style="color:var(--mut)">No messages yet.</div>';l.scrollTop=l.scrollHeight}}
 (async()=>{db=mkdb();R();
  try{const sv=JSON.parse(localStorage.getItem('pk')||'null');if(sv)await login(sv.p,sv.a,true)}catch(e){}R()})();
 </script></body></html>
